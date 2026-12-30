@@ -1,8 +1,8 @@
 {
-    "version":  "2.16.2",
-    "file":  "QQFarm-2.16.2-win-x64-app.zip",
-    "sha256":  "407514FA1E27762D668411EC07592D4358D4EC6C5B47809EA9E92C2211AA4CC8",
-    "size":  60191730,
-    "builtAt":  "2026-12-30T17:15:06.6296941+08:00",
-    "notes":  "上游 v2.16.2：QQ好友刷新修复、微信取码等；含 GitHub 自动更新+失败回滚（更新源：Liu98Fan/qq-farm-evolution desktop-release）"
+    "version":  "2.19.0",
+    "file":  "QQFarm-2.19.0-win-x64-app.zip",
+    "sha256":  "5194D236EE3BCC1E7A913F6A172BF88D227CF5341B01634C1A8EA2C968186926",
+    "size":  60349576,
+    "builtAt":  "2026-12-30T17:34:40.3586162+08:00",
+    "notes":  "上游 v2.19.0：餐厅页、微信登录取码中断继续登录、网页更新交接修复等"
 }
